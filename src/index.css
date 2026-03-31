@@ -1,0 +1,42 @@
+/* FONTS */
+@font-face {
+  font-family: 'Work Sans';
+  font-display: swap;
+  font-style: normal;
+  src: url('/src/assets/fonts/WorkSans-VariableFont_wght.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Work Sans';
+  font-display: swap;
+  font-style: italic;
+  src: url('/src/assets/fonts/WorkSans-Italic-VariableFont_wght.ttf') format('truetype');
+}
+
+/* CUSTOM PROPERTIES */
+:root {
+  --clr-purple-100: hsl(275, 100%, 97%);
+  --clr-purple-600: hsl(292, 16%, 49%);
+  --clr-purple-950: hsl(292, 42%, 14%);
+  --clr-white: hsl(0, 100%, 100%);
+
+  --ff-primary: 'Work Sans', sans-serif;
+
+  --fw-normal: 400;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+}
+
+body {
+  font-family: var(--ff-primary);
+  font-size: 1rem;
+}
