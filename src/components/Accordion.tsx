@@ -8,7 +8,9 @@ const Accordion = ({ title, content }: Props) => {
     <li className="accordion">
       <div className="accordion__top-section">
         <h2>{title}</h2>
-        <button className="accordion__toggler">-</button>
+        <div>
+          <button className="accordion__toggler"></button>
+        </div>
       </div>
       <p className="accordion__content">{content}</p>
     </li>

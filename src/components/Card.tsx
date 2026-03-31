@@ -6,11 +6,11 @@ const Card = () => {
   return (
     <div className="accordion-card">
       <header className="accordion-card__header">
-        <img src={starIcon} alt="" />
+        <img className="accordion-icon" src={starIcon} alt="" />
         <h1 className="accordion-card__title">FAQs</h1>
       </header>
       <div className="accordion-card__body">
-        <ul>
+        <ul className="accordions-list">
           {accordionData.map((data) => {
             return (
               <Accordion
