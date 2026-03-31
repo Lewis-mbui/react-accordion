@@ -10,13 +10,13 @@ const Accordion = ({ title, content }: Props) => {
 
   return (
     <li className={`accordion ${isExpanded ? "expanded" : ""}`}>
-      <div className="accordion__top-section">
+      <div
+        className="accordion__top-section"
+        onClick={() => setExpanded((isExpanded) => !isExpanded)}
+      >
         <h2>{title}</h2>
         <div>
-          <button
-            className="accordion__toggler"
-            onClick={() => setExpanded((isExpanded) => !isExpanded)}
-          ></button>
+          <button className="accordion__toggler"></button>
         </div>
       </div>
       <p className="accordion__content">{content}</p>

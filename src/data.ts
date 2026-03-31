@@ -13,7 +13,7 @@ export const accordionData: AccordionData[] = [
   {
     id: 2,
     title: "Is Frontend Mentor free?",
-    content: `  Yes, Frontend Mentor offers both free and premium coding challenges, with the free option providing access to a range of projects suitable for all skill levels.`,
+    content: `Yes, Frontend Mentor offers both free and premium coding challenges, with the free option providing access to a range of projects suitable for all skill levels.`,
   },
   {
     id: 3,
